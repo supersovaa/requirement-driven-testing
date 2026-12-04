@@ -11,6 +11,13 @@ Treat requirements and design as authority, and test definitions as a planning o
 
 When planning additions or expansions to automatically collected tests, apply [`ci-execution-efficiency`](https://github.com/supersovaa/ci-efficiency/blob/main/skills/execution/SKILL.md) to their recurring execution cost, including when CI workflow files stay unchanged.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 計画 | 要件・設計を検証するテスト計画を作る |
+| テスト・検証 | 必要なテストケースと期待結果を決める |
+
 ## Establish the planning scope
 
 Use the settled requirements and design that govern the requested work.
