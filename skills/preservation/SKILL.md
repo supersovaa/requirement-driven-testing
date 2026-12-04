@@ -11,6 +11,13 @@ Apply [`test-lifecycle`](https://github.com/supersovaa/test-lifecycle/blob/main/
 For retained tests, preserve their selected guarantees using methods allowed by the [prohibition on high-volume repetition](../planning/SKILL.md#prohibit-high-volume-repetition), applying it before retaining or executing the affected tests.
 When selecting or executing verification that may launch real complete games, simulations, episodes, or similarly costly end-to-end trials, apply [`test-execution-budget`](../execution/SKILL.md) before selecting commands to determine whether those trials are necessary and to bound justified execution.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 実装 | 挙動を保つリファクタリングを行う |
+| テスト・検証 | リファクタリング時に既存テストの保証を維持する |
+
 ## Identify established guarantees
 
 Before changing an existing test, identify the requirement or design guarantee it intentionally establishes.

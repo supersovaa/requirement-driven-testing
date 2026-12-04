@@ -14,6 +14,12 @@ Test planning belongs to `test-evidence-planning`.
 
 When adding or expanding automatically collected tests, apply [`ci-execution-efficiency`](https://github.com/supersovaa/ci-efficiency/blob/main/skills/execution/SKILL.md), including when CI workflow files stay unchanged.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| テスト・検証 | テスト定義から自動・手動の検証を実装する |
+
 ## Consume settled test definitions
 
 Use settled cases, expected outcomes, and lifecycle decisions from the test plan for pending verification or from current test design for introduced verification, applying the [prohibition on high-volume repetition](../planning/SKILL.md#prohibit-high-volume-repetition) before implementation or execution.

@@ -9,6 +9,12 @@ Before choosing a command, check what its tests and indirect runners can launch.
 
 Before command selection, apply the [prohibition on high-volume repetition](../planning/SKILL.md#prohibit-high-volume-repetition). Return definitions prescribing it to `test-evidence-planning` for replacement, keeping the governing guarantee pending. Apply the necessity and budgeting rules below only to permitted verification methods.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| テスト・検証 | 実対戦や高コストな検証の実行範囲を選ぶ |
+
 ## Establish whether real trials are necessary
 
 Identify the specific settled guarantee or diagnostic question, the failure to detect, and relevant existing evidence. Compare complete trials with source or contract inspection, compilation, deterministic unit or component tests, focused state-transition tests, controlled fixtures, injected results, and reusable verified evidence.

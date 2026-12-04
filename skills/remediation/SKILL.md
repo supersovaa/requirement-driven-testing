@@ -7,6 +7,12 @@ description: Use when addressing review findings about missing or insufficient a
 
 When a finding identifies a settled case, restore its required evidence. If the obligation itself is undecided, use the planning handoff below. A review finding does not authorize a new requirement or design contract.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| テスト・検証 | レビューで見つかったテスト根拠の不足を修復する |
+
 ## Confirm the gap is already settled
 
 Apply [`test-lifecycle`](https://github.com/supersovaa/test-lifecycle/blob/main/SKILL.md) to confirm that the case remains a current verification obligation.

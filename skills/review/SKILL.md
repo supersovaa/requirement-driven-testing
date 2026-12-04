@@ -11,6 +11,12 @@ Apply [`test-lifecycle`](https://github.com/supersovaa/test-lifecycle/blob/main/
 Treat settled product requirements and design contracts as authority, the test plan as the contract for pending verification, and current test design as the contract for introduced verification.
 When independently selecting or executing verification, apply the [prohibition on high-volume repetition](../planning/SKILL.md#prohibit-high-volume-repetition), including for unchanged tests reused as evidence. For verification that may launch real complete games, simulations, episodes, or similarly costly end-to-end trials, also apply [`test-execution-budget`](../execution/SKILL.md) before selecting commands.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| レビュー | テスト根拠の十分性をレビューする |
+
 ## Establish the review authority
 
 Use the settled test plan for pending verification and the current test design for introduced tests or manual procedures within the review scope.
